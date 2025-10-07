@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Udangangan Pernikahan Wahit & Macha</title>
+  <meta name="description" content="Undangan elegan Ereh & Mikasa dengan RSVP, kirim doa, galeri, countdown, dan peta." />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preload" href="assets/hero.jpg" as="image" />
+  <link rel="preload" href="Audio WhatsApp 2025-10-07 pukul 19.30.37_490c76c1.mp3" as="audio" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio src="Audio WhatsApp 2025-10-07 pukul 19.30.37_490c76c1.mp3" id="bgMusic" loop></audio>
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="brand">Wahit & Macha</div>
+    <button class="menu-btn" aria-label="Toggle menu">☰</button>
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#details">Tempat Acara</a></li>
+      <li><a href="#gallery">My Foto</a></li>
+      <li><a href="#guestbook">Do'a</a></li>
+      <li><a href="#rsvp">Data Kehadiran</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <img src="Gambar WhatsApp 2025-10-07 pukul 19.14.46_ccf12d11.jpg" alt="Wahit & Macha" class="hero-img" />
+    <div class="hero-overlay">
+      <h1 class="couple"> Wahit & Macha </h1>
+      <p class="date"> 22 Okt 2222 </p>
+      <div id="countdown" class="countdown" aria-live="polite"></div>
+      <div class="hero-actions">
+        <a href="#rsvp" class="btn primary"> Konfirmasi Kehadiran </a>
+        <button id="playMusic" class="btn outline" aria-label="Putar musik">🎵 Putar Musik</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Detail acara -->
+  <section id="details" class="section">
+    <h2 class="section-title"> Tempat Acara </h2>
+    <div class="details-grid">
+      <div class="card">
+        <h3>Akad Nikah</h3>
+        <p><strong>Waktu:</strong> 15.00 WIB </p>
+        <p><strong>Tanggal:</strong> 22 okt 2222 </p>
+        <p><strong>Tempat:</strong> Red Fox </p>
+      </div>
+      <div class="card">
+        <h3>Resepsi</h3>
+        <p><strong>Waktu:</strong> 19.00–21.00 WIB </p>
+        <p><strong>Tanggal:</strong> 22 okt 2222 </p>
+        <p><strong>Tempat:</strong> HarburBay </p>
+      </div>
+      <div class="card quote">
+         <h2 class="section-title"> Kata Kata Pengantin </h2>
+        <blockquote>
+          Ucapan Penuh Doa
+"Selamat menempuh hidup baru! Semoga cinta kalian selalu tumbuh, kebahagiaan selalu menyertai, dan rumah tangga kalian dipenuhi keberkahan."
+
+      </div>
+    </div>
+  </section>
+
+  <!-- filepath: c:\xampp\htdocs\Website Pernikahan\index.html -->
+<!-- Galeri (2 foto + lightbox) -->
+<section id="gallery" class="section">
+  <h2 class="section-title">Galeri Cinta</h2>
+  <div class="gallery">
+    <div class="gallery-track gallery-2">
+      <img src="Gambar WhatsApp 2025-10-07 pukul 19.53.15_f64de9bb.jpg" alt="Foto Ereh & Mikasa 1" class="glight" />
+      <img src="" alt="Foto Ereh & Mikasa 2" class="glight" />
+    </div>
+    <div class="gallery-controls">
+    </div>
+  </div>
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <img id="lightboxImg" alt="Foto galeri" />
+    <button id="lightboxClose" class="lightbox-close" aria-label="Tutup">✕</button>
+  </div>
+</section>
+
+  <!-- Kirim doa -->
+  <section id="guestbook" class="section">
+    <h2 class="section-title">Kirim Doa & Ucapan</h2>
+    <form id="doaForm" class="form">
+      <input type="text" id="namaDoa" placeholder="Nama Anda" required aria-label="Nama" />
+      <textarea id="pesanDoa" placeholder="Tulis doa atau ucapan..." required aria-label="Ucapan"></textarea>
+      <button type="submit" class="btn primary">Kirim</button>
+      <p class="form-hint">Ucapan disimpan secara lokal di perangkat ini.</p>
+    </form>
+    <div id="ucapanList" class="ucapan-list" aria-live="polite"></div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="section">
+    <h2 class="section-title">Konfirmasi Kehadiran (RSVP)</h2>
+    <form id="rsvpForm" class="form">
+      <input type="text" id="namaRsvp" placeholder="Nama Anda" required aria-label="Nama" />
+      <select id="statusRsvp" required aria-label="Status kehadiran">
+        <option value="">Pilih status kehadiran</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Tidak Hadir">Tidak Hadir</option>
+      </select>
+      <input type="number" id="jumlahRsvp" placeholder="Jumlah tamu (opsional)" min="1" aria-label="Jumlah tamu" />
+      <button type="submit" class="btn primary">Kirim RSVP</button>
+      <p class="form-hint">Data RSVPs disimpan secara lokal di perangkat ini.</p>
+    </form>
+    <div id="rsvpList" class="rsvp-list" aria-live="polite"></div>
+    <div class="share">
+      <button id="shareBtn" class="btn outline">Bagikan Undangan</button>
+      <span id="shareStatus" class="share-status"></span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Dengan cinta, Wahit & Macha • 22 Oktober 2222</p>
+    <p class="tiny">Terima kasih atas doa dan kehadiran Anda.</p>
+  </footer>
+
+  <!-- Audio -->
+  <audio id="bgMusic" src="Audio WhatsApp 2025-10-07 pukul 19.30.37_490c76c1.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
